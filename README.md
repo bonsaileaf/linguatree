@@ -6,6 +6,19 @@ A phone-first website that teaches linguistics to learners below university leve
 
 ## What's here
 - `index.html` – the V7 interactive prototype (one self-contained file: screens, topic tree, lessons, practice and IPA sounds).
+- `versions/` – every version from V1 to V7, so you can see how the design changed.
+
+## All versions
+
+| Version | Date | Notes |
+|---|---|---|
+| [V1](https://bonsaileaf.github.io/linguatree/versions/V1.html) | 23 Nov 2026 |  |
+| [V2](https://bonsaileaf.github.io/linguatree/versions/V2.html) | 25 Nov 2026 |  |
+| [V3](https://bonsaileaf.github.io/linguatree/versions/V3.html) | 26 Nov 2026 |  |
+| [V4](https://bonsaileaf.github.io/linguatree/versions/V4.html) | 28 Nov 2026 |  |
+| [V5](https://bonsaileaf.github.io/linguatree/versions/V5.html) | 21 Dec 2026 | First version published here, with its later bug fixes |
+| [V6](https://bonsaileaf.github.io/linguatree/versions/V6.html) | 30 Dec 2026 | Bug fixes for computers and shorter lessons |
+| [V7](https://bonsaileaf.github.io/linguatree/versions/V7.html) | 30 Dec 2026 | Bonsai redesign (current version) |
 
 ## New in V7
 - A new look: the main map is a bonsai, with one group of leaves for each branch of linguistics.
