@@ -22,13 +22,13 @@ A phone-first website that teaches linguistics to learners below university leve
 | [V8](https://bonsaileaf.github.io/linguatree/versions/V8.html) | 31 Dec 2026 | Growing branch, garden backgrounds and a phonetics challenge (current version) |
 
 ## New in V8
-- A branch grows across the top of every lesson and challenge. A right answer grows a flower, and a hint or a mistake grows a leaf. Showing the solution grows nothing. A perfect run ends with a golden flower.
+- A branch grows across the top of the introductions, lessons and challenges. A right answer grows a flower, and a hint or a mistake grows a leaf. Showing the solution grows nothing. A perfect run ends with a golden flower.
 - Finishing a lesson grows a new petal. Finishing a challenge opens white blossoms, petal by petal.
-- The bonsai now stands on the veranda of a house with a garden behind it, by day and by night.
+- The bonsai now stands on the veranda of a house with a garden behind it, by day and by night. The sun and moon move with the time on your device, with drifting clouds and passing birds.
 - New phonetics challenge, "English words in Japanese", using the IPA.
 - Challenges show one question at a time and keep your answers when you switch.
 - Questions about other languages start with a short introduction to the language.
-- Dark mode can follow your device, and one switch turns all sound off.
+- Dark mode turns on by itself in the evening, and one switch turns all sound off.
 
 ## Added in V7
 - A new look: the main map is a bonsai, with one group of leaves for each branch of linguistics.
